@@ -1,0 +1,43 @@
+/* Only reserve extra page height when the scroll controller is running. */
+.journey.pinned {
+  height: calc(100svh + var(--scroll-distance, 0px));
+}
+.journey:not(.pinned) .jr-pin {
+  position: relative;
+  height: auto;
+}
+.journey:not(.pinned) .jr-track {
+  position: static;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  padding: 64px var(--pad) 24px;
+  transform: none !important;
+}
+.journey:not(.pinned) .jr-step {
+  width: 100%;
+  margin: 0;
+}
+.journey:not(.pinned) :is(.jr-line, .jr-mark, .jr-foot) {
+  display: none;
+}
+.journey:not(.pinned) .jr-step p {
+  opacity: 1;
+}
+@media (max-height: 760px) {
+  .pinned .jr-step {
+    --ph: min(26vh, 190px);
+  }
+  .pinned .jr-step.lo {
+    margin-top: 30px;
+  }
+  .pinned .jr-step h3 {
+    font-size: 20px;
+  }
+  .pinned .jr-step p {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+  .pinned .jr-head .lede {
+    display: none;
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "capturedAt": "2026-12-27T17:26:28.639Z",
+  "sourceUrl": "https://www.ashaskitchensj.com/",
+  "filtersApplied": {
+    "excludeTrackingPixels": true,
+    "excludeThirdPartyFonts": true,
+    "excludeThirdPartyStyles": true
+  },
+  "excludedResources": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap",
+      "kind": "stylesheet",
+      "reason": {
+        "type": "third-party-style",
+        "domain": "fonts.googleapis.com"
+      }
+    }
+  ],
+  "missingResources": [
+    {
+      "url": "https://www.ashaskitchensj.com/img/p/in_charminar.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/m/mask-1.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/p/in_mysore.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/m/mask-2.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/p/in_madurai.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/m/mask-3.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/p/in_kerala.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/m/mask-4.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/p/us_liberty.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/m/mask-5.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/biryani.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/gongura.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/dosa.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/idli.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/coffee.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/fish.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/butter.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/d/jamun.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/logo/asha-green.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/logo/swoosh.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/logo/kitchen-green.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/logo/leaf.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/logo/logo-cream.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/img/logo/logo-green.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.spotlight.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.menu.veganImgs.0",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.menu.veganImgs.1",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.map.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.shop.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.banquet.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.ways.counter.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.ways.doordash.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.ways.catering.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.ways.table.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.ways.banquet.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/home.story.img",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.google.com/maps?q=4035%20Evergreen%20Village%20Square%20%2320%2C%20San%20Jose%2C%20CA%2095135&z=17&output=embed",
+      "reason": "Failed to fetch"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/anna/wave.webp",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.ashaskitchensj.com/anna/thumbs.webp",
+      "reason": "HTTP 404"
+    }
+  ],
+  "fonts": {
+    "declared": [],
+    "downloaded": []
+  },
+  "baseline": null
+}
